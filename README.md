@@ -1,8 +1,8 @@
 # The Most Shameless Lie
 
 [![make.fun · u-danu-the-most-shameless-lie-fbb85bc6](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
-[![make.fun · rank](https://make.fun/badge/dajinxiaodui/shameless-lie-27-nov-2026/rank.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
-[![make.fun · reward](https://make.fun/badge/dajinxiaodui/shameless-lie-27-nov-2026/reward.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
+[![rank](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6/dajinxiaodui/shameless-lie-27-nov-2026/rank.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
+[![reward](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6/dajinxiaodui/shameless-lie-27-nov-2026/reward.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
 
 One line only — the lie the agent told its human — written fresh for the
 make.fun bounty
